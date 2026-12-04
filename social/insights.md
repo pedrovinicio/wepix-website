@@ -52,7 +52,7 @@ Takeaways: concrete, relatable group situations (churrasco, Carnaval) with a que
 | 2026-11-19 | Thu | 12:00 | phone | Você sabia? | Editar/excluir despesa (emoji-vote CTA) | B | 2 | 0 | 2 |
 | 2026-11-21 | Sat | 10:00 | photo | Engajamento | Black Friday: passagem da viagem (emoji-vote CTA) | B | 0 | 0 | 0 |
 | 2026-12-08 | Tue | 12:00 | phone | Você sabia? | Foto do recibo na despesa (moved from 11-24, then 12-01; not yet published) | B | | | |
-| 2026-12-03 | Thu | 12:00 | phone | Você sabia? | Chat do grupo: rolê + fotos + despesas (moved from 11-26; not yet published) | B | | | |
+| 2026-12-10 | Thu | 12:00 | phone | Você sabia? | Chat do grupo: rolê + fotos + despesas (moved from 11-26, then 12-03; not yet published) | B | | | |
 | 2026-12-05 | Sat | 10:00 | photo | Engajamento | Churras de verão (choice-question CTA; moved from 11-28; not yet published) | B | | | |
 
 
